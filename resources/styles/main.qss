@@ -1,0 +1,359 @@
+/* ============================================================================
+   FARMAKIT - Estilos Globales
+   ============================================================================ */
+
+/* Colores principales */
+QWidget {
+    background-color: #f5f5f5;
+    color: #333333;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 10pt;
+}
+
+/* ============================================================================
+   LOGIN WINDOW - Ventana de Login
+   ============================================================================ */
+
+/* Título principal */
+#titleLabel {
+    color: #2c3e50;
+    font-size: 28pt;
+    font-weight: bold;
+    margin: 10px;
+}
+
+/* Subtítulo */
+#subtitleLabel {
+    color: #7f8c8d;
+    font-size: 10pt;
+    margin: 5px;
+}
+
+/* Hospital */
+#hospitalLabel {
+    color: #95a5a6;
+    font-size: 9pt;
+    font-style: italic;
+}
+
+/* Frame del formulario */
+#formFrame {
+    background-color: white;
+    border: 1px solid #dcdcdc;
+    border-radius: 10px;
+    padding: 30px;
+}
+
+/* Labels de los campos - SIMPLE Y CLARO */
+QLabel#fieldLabel {
+    color: #2c3e50;
+    font-weight: bold;
+    font-size: 11pt;
+    background: transparent;
+    border: none;
+    padding: 0px;
+    margin: 0px;
+}
+
+/* Campos de entrada */
+QLineEdit#inputField {
+    background-color: #ffffff;
+    border: 2px solid #dcdcdc;
+    border-radius: 5px;
+    padding: 10px 12px;
+    font-size: 11pt;
+    color: #2c3e50;
+    min-height: 40px;
+}
+
+QLineEdit#inputField:focus {
+    border: 2px solid #3498db;
+    background-color: #f8f9fa;
+}
+
+QLineEdit#inputField:hover {
+    border: 2px solid #bdc3c7;
+}
+
+/* Checkbox "Recordar usuario" */
+QCheckBox#rememberCheckbox {
+    color: #7f8c8d;
+    font-size: 10pt;
+    spacing: 8px;
+}
+
+QCheckBox#rememberCheckbox::indicator {
+    width: 20px;
+    height: 20px;
+    border: 2px solid #bdc3c7;
+    border-radius: 4px;
+    background-color: white;
+}
+
+QCheckBox#rememberCheckbox::indicator:checked {
+    background-color: #3498db;
+    border: 2px solid #3498db;
+}
+
+QCheckBox#rememberCheckbox::indicator:hover {
+    border: 2px solid #3498db;
+}
+
+/* Botón de Login */
+QPushButton#loginButton {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 12px;
+    font-size: 12pt;
+    font-weight: bold;
+    min-height: 45px;
+}
+
+QPushButton#loginButton:hover {
+    background-color: #2980b9;
+}
+
+QPushButton#loginButton:pressed {
+    background-color: #21618c;
+}
+
+QPushButton#loginButton:disabled {
+    background-color: #bdc3c7;
+    color: #7f8c8d;
+}
+
+/* Label de error */
+#errorLabel {
+    color: #e74c3c;
+    font-size: 10pt;
+    padding: 10px;
+    background-color: #fadbd8;
+    border: 1px solid #e74c3c;
+    border-radius: 5px;
+}
+
+/* Label de versión */
+#versionLabel {
+    color: #95a5a6;
+    font-size: 8pt;
+}
+
+/* ============================================================================
+   BOTONES GENERALES
+   ============================================================================ */
+
+QPushButton {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 16px;
+    font-size: 10pt;
+    min-height: 30px;
+}
+
+QPushButton:hover {
+    background-color: #2980b9;
+}
+
+QPushButton:pressed {
+    background-color: #21618c;
+}
+
+QPushButton:disabled {
+    background-color: #bdc3c7;
+    color: #7f8c8d;
+}
+
+/* ============================================================================
+   INPUTS GENERALES
+   ============================================================================ */
+
+QLineEdit, QTextEdit, QPlainTextEdit {
+    background-color: #ffffff;
+    border: 2px solid #dcdcdc;
+    border-radius: 5px;
+    padding: 6px 10px;
+    font-size: 10pt;
+    color: #2c3e50;
+}
+
+QLineEdit:focus, QTextEdit:focus, QPlainTextEdit:focus {
+    border: 2px solid #3498db;
+    background-color: #f8f9fa;
+}
+
+QLineEdit:disabled, QTextEdit:disabled, QPlainTextEdit:disabled {
+    background-color: #ecf0f1;
+    color: #95a5a6;
+}
+
+/* ============================================================================
+   COMBOBOX
+   ============================================================================ */
+
+QComboBox {
+    background-color: #ffffff;
+    border: 2px solid #dcdcdc;
+    border-radius: 5px;
+    padding: 6px 10px;
+    font-size: 10pt;
+    color: #2c3e50;
+    min-height: 25px;
+}
+
+QComboBox:hover {
+    border: 2px solid #bdc3c7;
+}
+
+QComboBox:focus {
+    border: 2px solid #3498db;
+}
+
+QComboBox::drop-down {
+    border: none;
+    width: 30px;
+}
+
+/* ============================================================================
+   TABLAS
+   ============================================================================ */
+
+QTableWidget, QTableView {
+    background-color: white;
+    border: 1px solid #dcdcdc;
+    border-radius: 5px;
+    gridline-color: #ecf0f1;
+    selection-background-color: #3498db;
+    selection-color: white;
+}
+
+QTableWidget::item, QTableView::item {
+    padding: 8px;
+}
+
+QTableWidget::item:hover, QTableView::item:hover {
+    background-color: #f8f9fa;
+}
+
+QHeaderView::section {
+    background-color: #34495e;
+    color: white;
+    padding: 8px;
+    border: none;
+    font-weight: bold;
+}
+
+/* ============================================================================
+   SCROLLBARS
+   ============================================================================ */
+
+QScrollBar:vertical {
+    border: none;
+    background-color: #ecf0f1;
+    width: 12px;
+    border-radius: 6px;
+}
+
+QScrollBar::handle:vertical {
+    background-color: #bdc3c7;
+    border-radius: 6px;
+    min-height: 20px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background-color: #95a5a6;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0px;
+}
+
+QScrollBar:horizontal {
+    border: none;
+    background-color: #ecf0f1;
+    height: 12px;
+    border-radius: 6px;
+}
+
+QScrollBar::handle:horizontal {
+    background-color: #bdc3c7;
+    border-radius: 6px;
+    min-width: 20px;
+}
+
+QScrollBar::handle:horizontal:hover {
+    background-color: #95a5a6;
+}
+
+QScrollBar::add-line:horizontal, QScrollBar::sub-line:horizontal {
+    width: 0px;
+}
+
+/* ============================================================================
+   LABELS
+   ============================================================================ */
+
+QLabel {
+    color: #2c3e50;
+    background: transparent;
+}
+
+/* ============================================================================
+   MENSAJES
+   ============================================================================ */
+
+QMessageBox {
+    background-color: white;
+}
+
+QMessageBox QPushButton {
+    min-width: 80px;
+}
+
+/* ============================================================================
+   MENÚS
+   ============================================================================ */
+
+QMenuBar {
+    background-color: #34495e;
+    color: white;
+    padding: 4px;
+}
+
+QMenuBar::item {
+    background-color: transparent;
+    padding: 8px 16px;
+}
+
+QMenuBar::item:selected {
+    background-color: #2c3e50;
+}
+
+QMenu {
+    background-color: white;
+    border: 1px solid #dcdcdc;
+}
+
+QMenu::item {
+    padding: 8px 30px;
+}
+
+QMenu::item:selected {
+    background-color: #3498db;
+    color: white;
+}
+
+/* ============================================================================
+   TOOLTIPS
+   ============================================================================ */
+
+QToolTip {
+    background-color: #2c3e50;
+    color: white;
+    border: 1px solid #34495e;
+    padding: 5px;
+    border-radius: 3px;
+}
